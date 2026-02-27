@@ -38,7 +38,7 @@ def index():
 # Flask runs index()
 # and returns the index.html page
 @app.route("/analyse", methods=["POST"])
-def analyze():
+def analyse():
     text = request.form.get("text", "")
     stats = compute_stats(text)
     return render_template("result.html", text=text, stats=stats) # grabs the form field called "text", If it doesn’t exist, it uses an empty string

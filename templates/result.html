@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Results</title>
+  </head>
+  <body>
+    <h1>Results</h1>
+
+    <p><strong>Total words:</strong> {{ stats.total_words }}</p>
+    <p><strong>Unique words:</strong> {{ stats.unique_words }}</p>
+
+    {% if stats.most_common_word %}
+      <p><strong>Most frequent word:</strong> {{ stats.most_common_word }} ({{ stats.most_common_count }} times)</p>
+    {% else %}
+      <p><em>No words entered.</em></p>
+    {% endif %}
+
+    <a href="/">Analyse another</a>
+  </body>
+</html>
